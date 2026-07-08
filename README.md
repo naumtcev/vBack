@@ -1,14 +1,15 @@
 ```bash
- php artisan make:model Product
+Установка проекта
+cp .env.example .env
+composer -V
+Если не установлены php и composer , то нужно установить
+php composer-setup.php --install-dir=bin --filename=composer
+npm install && npm run build
 
- php artisan migrate
+php artisan key:generate
+php artisan migrate
+/mysql попросит создать новую базу viragetest => согласиться
 
-php artisan make:controller Api/V1/ProductController --model=Product --requests --api
-
-----
----start seeds
 php artisan db:seed
-
-//start server
 php artisan serve
 ```
